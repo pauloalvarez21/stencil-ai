@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: stencil-ai
+
+logging:
+  level:
+    com.gaelectronica.stencil_ai: DEBUG
+
+openrouter:
+  api-key: ${OPENAI_API_KEY}
+  base-url: ${OPENAI_BASE_URL}
+  model: ${OPENAI_MODEL}
